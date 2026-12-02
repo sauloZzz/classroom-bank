@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Banco del Aula</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@500;600;700;800;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+<script type="module" src="js/main.js"></script>
+</head>
+<body>
+
+<div id="splash">
+  <div class="splash-center">
+    <div class="seal"><div class="img-emblem"></div></div>
+    <div class="splash-brand"><b data-i18n="app.name">Banco del Aula</b><span class="institution" data-i18n="app.tagline">Educación financiera en el aula</span></div>
+    <div class="splash-bar"><i></i></div>
+  </div>
+  <div class="splash-foot" data-i18n="splash.connecting">Conectando con el lector de forma segura…</div>
+</div>
+<div id="loadingBar"></div>
+<div id="veil"><div style="display:flex;flex-direction:column;align-items:center">
+  <div class="seal"><div class="img-emblem"></div></div><div id="veilText"></div></div></div>
+
+<header id="header" class="hidden">
+  <div class="brand"><div class="img-emblem" aria-hidden="true"></div><div><b data-i18n="app.name">Banco del Aula</b><small class="institution" data-i18n="app.tagline">Educación financiera en el aula</small></div></div>
+  <div class="reader"><i class="dot reader-dot"></i><span class="reader-text" data-i18n="reader.connecting">Conectando…</span></div>
+  <div class="account">
+    <div id="headerLang"></div>
+    <div class="user-chip"><div class="avatar" id="accountAvatar"></div><div><b id="accountName"></b><small id="accountRole"></small></div></div>
+    <button class="btn-icon" onclick="openPasswordDialog()" data-i18n-title="header.changePassword"><svg class="i" viewBox="0 0 24 24"><rect x="4" y="11" width="16" height="10" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/></svg><span data-i18n="header.password">Contraseña</span></button>
+    <button class="btn-icon logout" onclick="signOut()" data-i18n-title="header.signOut"><svg class="i" viewBox="0 0 24 24"><path d="M15 4h3a2 2 0 0 1 2 2v12a2 2 0 0 1-2 2h-3"/><path d="M10 17l-5-5 5-5M5 12h11"/></svg><span data-i18n="header.exit">Salir</span></button>
+  </div>
+</header>
+
+<main id="app"></main>
+
+<div id="modal" class="modal-backdrop hidden" onclick="if (event.target === this) closeModal()">
+  <div class="box modal" id="modalContent"></div>
+</div>
+<div id="toast"></div>
+</body>
+</html>

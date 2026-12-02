@@ -1,0 +1,26 @@
+# Student data: never commit the database
+*.db
+*.db-journal
+*.db-wal
+*.db-shm
+*.csv
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Node / TypeScript
+node_modules/
+*.js.map
+
+# Test output
+/screenshots/
+test-results/
+
+# Editors / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

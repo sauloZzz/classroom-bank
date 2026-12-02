@@ -1,0 +1,15 @@
+{
+  "name": "classroom-bank",
+  "version": "1.0.0",
+  "private": true,
+  "description": "NFC-card classroom bank for financial-education and economics classes (bilingual ES/EN)",
+  "type": "module",
+  "scripts": {
+    "build": "tsc -p .",
+    "dev": "tsc -p . --watch",
+    "check": "tsc -p . --noEmit"
+  },
+  "devDependencies": {
+    "typescript": ">=5.6"
+  }
+}
